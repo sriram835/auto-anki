@@ -1,0 +1,42 @@
+Anki 26.09.4 (c06370ff) (ao)
+Python 3.13.17 Qt 6.11.2 PyQt 6.11.0
+Platform: Windows-11-10.0.26300-SP0
+
+Exception in thread Thread-2 (listen):
+Traceback (most recent call last):
+  File "threading.py", line 1044, in _bootstrap_inner
+  File "threading.py", line 995, in run
+  File "C:\Users\Sri Ram\AppData\Roaming\Anki2\addons21\auto_anki_plugin\__init__.py", line 108, in listen
+    QMetaObject.invokeMethod(
+    ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        Q_ARG(object, client_addr)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: arguments did not match any overloaded call:
+  invokeMethod(obj: QObject|None, member: str, a2: Qt.ConnectionType, ret: QGenericReturnArgument, value0: QGenericArgument = QGenericArgument(nullptr), value1: QGenericArgument = QGenericArgument(), value2: QGenericArgument = QGenericArgument(), value3: QGenericArgument = QGenericArgument(), value4: QGenericArgument = QGenericArgument(), value5: QGenericArgument = QGenericArgument(), value6: QGenericArgument = QGenericArgument(), value7: QGenericArgument = QGenericArgument(), value8: QGenericArgument = QGenericArgument(), value9: QGenericArgument = QGenericArgument()): argument 1 has unexpected type 'AnkiUDPServer'
+  invokeMethod(obj: QObject|None, member: str, ret: QGenericReturnArgument, value0: QGenericArgument = QGenericArgument(nullptr), value1: QGenericArgument = QGenericArgument(), value2: QGenericArgument = QGenericArgument(), value3: QGenericArgument = QGenericArgument(), value4: QGenericArgument = QGenericArgument(), value5: QGenericArgument = QGenericArgument(), value6: QGenericArgument = QGenericArgument(), value7: QGenericArgument = QGenericArgument(), value8: QGenericArgument = QGenericArgument(), value9: QGenericArgument = QGenericArgument()): argument 1 has unexpected type 'AnkiUDPServer'
+  invokeMethod(obj: QObject|None, member: str, type: Qt.ConnectionType, value0: QGenericArgument = QGenericArgument(nullptr), value1: QGenericArgument = QGenericArgument(), value2: QGenericArgument = QGenericArgument(), value3: QGenericArgument = QGenericArgument(), value4: QGenericArgument = QGenericArgument(), value5: QGenericArgument = QGenericArgument(), value6: QGenericArgument = QGenericArgument(), value7: QGenericArgument = QGenericArgument(), value8: QGenericArgument = QGenericArgument(), value9: QGenericArgument = QGenericArgument()): argument 1 has unexpected type 'AnkiUDPServer'
+  invokeMethod(obj: QObject|None, member: str, value0: QGenericArgument = QGenericArgument(nullptr), value1: QGenericArgument = QGenericArgument(), value2: QGenericArgument = QGenericArgument(), value3: QGenericArgument = QGenericArgument(), value4: QGenericArgument = QGenericArgument(), value5: QGenericArgument = QGenericArgument(), value6: QGenericArgument = QGenericArgument(), value7: QGenericArgument = QGenericArgument(), value8: QGenericArgument = QGenericArgument(), value9: QGenericArgument = QGenericArgument()): argument 1 has unexpected type 'AnkiUDPServer'
+Exception in threading.excepthook:
+Exception ignored in thread started by <bound method Thread._bootstrap of <Thread(Thread-2 (listen), started daemon 17600)>>:
+Traceback (most recent call last):
+  File "threading.py", line 1015, in _bootstrap
+  File "threading.py", line 1046, in _bootstrap_inner
+  File "threading.py", line 1303, in invoke_excepthook
+AttributeError: 'ErrorHandler' object has no attribute 'flush'
+Exception ignored in sys.unraisablehook: <built-in function unraisablehook>
+AttributeError: 'ErrorHandler' object has no attribute 'flush'
+===Add-ons (active)===
+(add-on provided name [Add-on folder, installed at, version, is config changed])
+'' ['auto_anki_plugin', 0, 'None', '']
+
+===IDs of active AnkiWeb add-ons===
+
+
+===Add-ons (inactive)===
+(add-on provided name [Add-on folder, installed at, version, is config changed])
+
