@@ -399,8 +399,11 @@ class RadialMenu(QWidget):
             text_rect = QRectF(-50, -15, 100, 30)
             fonts = QFontDatabase.families()
 
+            """
+
             for font in fonts:
                 print(font)
+            """
 
             font = QFont("Rockwell", 11)
             font.setBold(False)
